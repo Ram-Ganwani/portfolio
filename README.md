@@ -18,7 +18,7 @@ npm run preview  # serve the production build
 
 All text (profile, skills, experience, projects, education, certifications) lives in `src/data/profile.ts`. Update that file and the page updates everywhere.
 
-The downloadable resume is `public/Ram_Ganwani_Resume.pdf`. Replace it with a newer PDF using the same file name.
+The downloadable resume is `public/Ram_Ganwani_Backend_NodeJs.pdf`. Replace it with a newer PDF using the same file name.
 
 ## Project structure
 
@@ -31,7 +31,7 @@ src/
   index.css             design tokens, layout and responsive styles
 public/
   favicon.svg
-  Ram_Ganwani_Resume.pdf
+  Ram_Ganwani_Backend_NodeJs.pdf
 ```
 
 ## Deploy

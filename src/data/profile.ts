@@ -52,7 +52,7 @@ export const profile = {
   phone: '+91 78283 08380',
   phoneHref: 'tel:+917828308380',
   linkedin: 'https://linkedin.com/in/ram-ganwani-860049254',
-  resumeFile: 'Ram_Ganwani_Resume.pdf',
+  resumeFile: 'Ram_Ganwani_Backend_NodeJs.pdf',
   location: 'Madhya Pradesh, India',
   about: [
     'I’m a backend developer at Healthray Technologies in Surat. I write the Node.js services behind a hospital management system that around 2,500 hospitals use for OPD, IPD, billing, pharmacy and medical records.',
