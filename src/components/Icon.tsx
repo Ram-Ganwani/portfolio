@@ -61,9 +61,19 @@ function visibleColor(hex: string) {
   return luminance < 70 ? '#e5e7eb' : `#${hex}`
 }
 
+const lightBrandColors: Record<string, string> = {
+  nodedotjs: '#548b44',
+  javascript: '#998300',
+  mongodb: '#358b39',
+  sequelize: '#247eaf',
+  swagger: '#548318',
+  postman: '#ce4e20',
+  linux: '#a77908',
+}
+
 export function BrandIcon({ icon, size = 28 }: { icon: SimpleIcon; size?: number }) {
   return (
-    <svg width={size} height={size} viewBox="0 0 24 24" fill={visibleColor(icon.hex)} aria-hidden="true" focusable="false">
+    <svg width={size} height={size} viewBox="0 0 24 24" fill={visibleColor(icon.hex)} color={lightBrandColors[icon.slug] ?? `#${icon.hex}`} aria-hidden="true" focusable="false">
       <path d={icon.path} />
     </svg>
   )

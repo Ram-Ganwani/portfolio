@@ -23,6 +23,15 @@
     <script>
       // Scroll animations only hide content when JavaScript is running
       document.documentElement.classList.add('js')
+      let theme = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'
+      try {
+        const saved = localStorage.getItem('portfolio-theme')
+        if (saved === 'light' || saved === 'dark') theme = saved
+      } catch {
+        // Keep the system theme when storage is unavailable.
+      }
+      document.documentElement.dataset.theme = theme
+      document.querySelector('meta[name="theme-color"]').content = theme === 'light' ? '#fafafa' : '#0a0a0b'
     </script>
   </head>
   <body>

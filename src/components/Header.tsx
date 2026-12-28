@@ -8,6 +8,20 @@ const ids = [...navLinks.map((link) => link.id), 'education']
 export default function Header() {
   const [open, setOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
+  const [dark, setDark] = useState(() => document.documentElement.dataset.theme === 'dark')
+
+  function toggleTheme() {
+    const theme = dark ? 'light' : 'dark'
+    document.documentElement.dataset.theme = theme
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#fafafa' : '#0a0a0b')
+    setDark(!dark)
+    try {
+      localStorage.setItem('portfolio-theme', theme)
+    } catch {
+      // The switch still works when storage is unavailable.
+    }
+  }
+
   const active = useActiveSection(ids)
   const progress = useScrollProgress()
 
@@ -43,6 +57,10 @@ export default function Header() {
             </a>
           ))}
         </nav>
+
+        <button type="button" className="theme-switch" onClick={toggleTheme} aria-pressed={dark} aria-label="Dark mode" title={dark ? 'Switch to light mode' : 'Switch to dark mode'}>
+          <span aria-hidden="true">{dark ? '☀' : '☾'}</span>
+        </button>
 
         <button
           type="button"

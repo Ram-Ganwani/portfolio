@@ -44,6 +44,8 @@ export interface Tech {
   icon: SimpleIcon
 }
 
+const experience = '2+ years experience'
+
 export const profile = {
   name: 'Ram Ganwani',
   roles: ['Backend Developer', 'Node.js', 'Healthcare SaaS'],
@@ -54,6 +56,7 @@ export const profile = {
   linkedin: 'https://linkedin.com/in/ram-ganwani-860049254',
   resumeFile: 'Ram_Ganwani_Backend_NodeJs.pdf',
   location: 'Madhya Pradesh, India',
+  experience,
   about: [
     'I’m a backend developer at Healthray Technologies in Surat. I write the Node.js services behind a hospital management system that around 2,500 hospitals use for OPD, IPD, billing, pharmacy and medical records.',
     'Most of my time goes into APIs, MySQL and MongoDB work, and reports. Lately I’ve been building an MCP server so our AI assistant can read hospital data without being able to touch anything it shouldn’t.',
@@ -61,13 +64,16 @@ export const profile = {
   facts: [
     { label: 'Based in', value: 'Madhya Pradesh, India' },
     { label: 'Working at', value: 'Healthray Technologies, Surat' },
-    { label: 'Experience', value: '2 years, backend' },
+    { label: 'Experience', value: `${experience}, backend` },
     { label: 'Open to', value: 'Backend roles, on-site or remote' },
   ],
 }
 
 // BASE_URL keeps the resume link working on GitHub Pages sub-paths
 export const resumeUrl = `${import.meta.env.BASE_URL}${profile.resumeFile}`
+
+// Profile photo is served from public/ so the path also works on GitHub Pages sub-paths
+export const photoUrl = `${import.meta.env.BASE_URL}Ram_Ganwani.jpg`
 
 export const technologies: Tech[] = [
   { name: 'Node.js', icon: siNodedotjs },

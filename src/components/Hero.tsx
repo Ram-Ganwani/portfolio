@@ -1,3 +1,4 @@
+import Avatar from './Avatar'
 import CodeVisual from './CodeVisual'
 import Icon from './Icon'
 import { profile, resumeUrl } from '../data/profile'
@@ -9,15 +10,18 @@ export default function Hero() {
     <section className="hero" id="top" aria-label="Introduction">
       <CodeVisual />
       <div className="container hero-content">
-        <h1 className="hero-name rise" style={{ animationDelay: '0.05s' }} aria-label={profile.name}>
-          {firstName}
-          <span className="dotted-i" aria-hidden="true">
-            ı<span className="tittle" />
-          </span>
-        </h1>
+        <div className="hero-title">
+          <Avatar />
+          <h1 className="hero-name rise" style={{ animationDelay: '0.05s' }} aria-label={profile.name}>
+            {firstName}
+            <span className="dotted-i" aria-hidden="true">
+              ı<span className="tittle" />
+            </span>
+          </h1>
+        </div>
 
         <p className="hero-roles rise" style={{ animationDelay: '0.2s' }}>
-          {profile.roles.map((role, index) => (
+          {[...profile.roles, profile.experience].map((role, index) => (
             <span key={role}>
               {index > 0 && <span className="sep" aria-hidden="true" />}
               {role}
