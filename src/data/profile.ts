@@ -44,12 +44,12 @@ export interface Tech {
   icon: SimpleIcon
 }
 
-const experience = '2+ years experience'
+const experience = 'Since Jan 2025'
 
 export const profile = {
   name: 'Ram Ganwani',
   roles: ['Backend Developer', 'Node.js', 'Healthcare SaaS'],
-  quote: '“I care about the boring parts: correct data, safe access and queries that stay fast.”',
+  quote: 'At Bigscal Technologies Pvt. Ltd., I build Node.js APIs for Healthray, a hospital management platform. My work spans patient records, billing, hospital quality metrics, and AI-assisted reporting.',
   email: 'ramganwani20@gmail.com',
   phone: '+91 78283 08380',
   phoneHref: 'tel:+917828308380',
@@ -58,13 +58,13 @@ export const profile = {
   location: 'Madhya Pradesh, India',
   experience,
   about: [
-    'I’m a backend developer at Healthray Technologies in Surat. I write the Node.js services behind a hospital management system that around 2,500 hospitals use for OPD, IPD, billing, pharmacy and medical records.',
-    'Most of my time goes into APIs, MySQL and MongoDB work, and reports. Lately I’ve been building an MCP server so our AI assistant can read hospital data without being able to touch anything it shouldn’t.',
+    'My work starts with the hospital workflow: what a clinician needs in a medical record, what billing staff need on a receipt, or which figures belong in a quality report.',
+    'I turn those requirements into database changes, API endpoints, and access rules. I document the endpoints in Swagger and work with frontend developers and QA on releases.',
   ],
   facts: [
     { label: 'Based in', value: 'Madhya Pradesh, India' },
-    { label: 'Working at', value: 'Healthray Technologies, Surat' },
-    { label: 'Experience', value: `${experience}, backend` },
+    { label: 'Working at', value: 'Bigscal Technologies Pvt. Ltd., Surat' },
+    { label: 'Backend experience', value: experience },
     { label: 'Open to', value: 'Backend roles, on-site or remote' },
   ],
 }
@@ -109,16 +109,15 @@ export const jobs: Job[] = [
   {
     period: 'Jan 2025 – Present',
     role: 'Node.js Developer',
-    company: 'Healthray Technologies Pvt. Ltd.',
+    company: 'Bigscal Technologies Pvt. Ltd.',
     location: 'Surat, Gujarat',
     summary:
-      'I work across most of the product: clinical modules, billing, reports, patient login and the newer AI features. The platform serves around 1M users and handles about 2,000 requests a second.',
+      'I build Node.js APIs, design database changes in Sequelize, and contribute reporting tools to Healthray’s AI assistant. My work connects patient registration, clinical records, and the reports hospital staff use.',
     points: [
-      'Built the MCP server our AI assistant uses to look up OPD visits, bills, receipts and audit logs. Every tool is read-only and limited to the hospital in the user’s token.',
-      'Added credit-based billing for the AI chat: plans, Razorpay payments, and a balance that goes down as a hospital uses the chat.',
-      'Wrote the scheduled jobs behind the quality-metrics dashboard, including a six-month backfill and Excel/CSV export.',
-      'Shipped the medical records (MRD), OT implant, incident and complaint modules, from migrations and models to role permissions and Swagger docs.',
-      'Added mobile OTP and JWT login for the patient app, and WhatsApp and SMS notifications for consultant referrals.',
+      'Added mobile number verification for patient registration and an API to link existing patient records to an Ayushman Bharat Health Account (ABHA).',
+      'Added inpatient consultant referrals with WhatsApp and SMS notifications so the receiving consultant can be notified when a referral is recorded.',
+      'Added audit logs for cancelled bills and edits to inpatient registrations. Corrected how payer details were counted in cash collection reports.',
+      'Integrated Razorpay credit purchases with the AI chat billing flow so hospitals can buy credits and track their balance.',
     ],
     stack: ['Node.js', 'Express', 'Sequelize', 'MySQL', 'MongoDB', 'Redis'],
   },
@@ -130,15 +129,15 @@ export const projects: Project[] = [
     label: 'Healthray',
     year: '2025 – Present',
     body: [
-      'A cloud platform that around 2,500 hospitals use for OPD, IPD, EMR, lab, pharmacy, billing and insurance, with each hospital’s data kept separate. I work on its Node.js backend.',
+      'Healthray is used by 2,500+ hospitals and 1M+ users. My contributions range from modeling what happens during an admission to making those records useful in dashboards, exports, and AI-assisted reports.',
     ],
     highlights: [
-      'MCP server that lets the AI assistant look up OPD visits, bills and audit logs through read-only tools, always limited to the hospital in the user’s JWT.',
-      'Quality-metrics dashboard built on daily snapshot jobs, with a six-month backfill and Excel/CSV export.',
-      'Credits for the AI chat: plans bought through Razorpay and used up as staff talk to the assistant.',
-      'Medical records (MRD) and OT implant modules, from migrations and permissions to Swagger docs.',
+      'Clinical records: I designed Sequelize models and migrations for ventilator sessions, surgical implants, medication errors, and incident reports.',
+      'Medical records: I linked document requests to patient records for turnaround-time reporting and added an inpatient report organized by diagnosis code (ICD).',
+      'Quality dashboard: I built daily snapshots for measures including infection control and critical care, backfilled six months of history, and added Excel and CSV exports.',
+      'AI reporting: I added read-only Model Context Protocol (MCP) tools for consultations, admissions, hospital expenses, insurance claims, and consultant referral revenue.',
     ],
-    stack: ['Node.js', 'Express', 'Sequelize', 'MySQL', 'MongoDB', 'Redis', 'MCP', 'Razorpay'],
+    stack: ['Node.js', 'Express', 'Sequelize', 'MySQL', 'MCP'],
   },
   {
     title: 'User Post Management System',
